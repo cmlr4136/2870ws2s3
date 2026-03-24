@@ -7,3 +7,4 @@ dig @62.128.193.35 www.leedsbradfordairport.co.uk +norecurse
 dig @198.41.0.4 0614323eca6e75c8.vercel-dns-013.com +norecurse
 dig @192.41.162.30 0614323eca6e75c8.vercel-dns-013.com +norecurse
 dig @205.251.194.9 0614323eca6e75c8.vercel-dns-013.com +norecurse
+dig @205.251.194.9 www.leedsbradfordairport.co.uk +norecurse
